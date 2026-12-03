@@ -149,6 +149,7 @@ FrankX free packs are **not** the center of this list; they are one more option:
 | [bielcarpi/hermes-live-voice](https://github.com/bielcarpi/hermes-live-voice) | Realtime voice gateway + Dashboard plugin over `/v1/runs`: local speech, Gemini Live or OpenAI Realtime · MIT · beta |
 | [ateymoori/pomelu](https://github.com/ateymoori/pomelu) | Open-source phone/foldable/tablet app (Android, Apache-2.0, beta): chat with your self-hosted Hermes Agent, voice, files, approvals · APK on GitHub Releases |
 | [nodelike/sikemux](https://github.com/nodelike/sikemux) | Native Mac/Linux app running Hermes over ACP as one team with Claude Code and Codex, phone apps · MIT |
+| [tech-team-up/techteamup](https://github.com/tech-team-up/techteamup) | Self-hosted task workspace where every job is a task with its own Hermes session, a plain-words timeline and a status, plus approvals and phone alerts · MIT · beta |
 
 ---
 
