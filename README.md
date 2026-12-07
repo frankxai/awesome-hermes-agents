@@ -143,6 +143,7 @@ FrankX free packs are **not** the center of this list; they are one more option:
 | [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop) | Desktop companion |
 | [dodo-reach/hermes-desktop](https://github.com/dodo-reach/hermes-desktop) | Mac-first pure SSH management — no extra gateway (~2k★) |
 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Multi-CLI desktop including Hermes |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | MIT desktop workspace that runs an installed Hermes Agent CLI beside other assistants. Hermes needs its own authentication and each run starts fresh. Keep human approval for shell or production actions. |
 | [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) | Local 24/7 cowork across many CLIs |
 | [qingchencloud/clawpanel](https://github.com/qingchencloud/clawpanel) | Multi-engine panel (OpenClaw + Hermes) |
 | [pyrate-llama/hermes-ui](https://github.com/pyrate-llama/hermes-ui) | Single-file glassmorphic web UI |
