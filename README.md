@@ -122,6 +122,7 @@ Key docs: [Profiles](https://hermes-agent.nousresearch.com/docs/user-guide/profi
 | [dachaimahogany/hermes-agent-hint](https://github.com/dachaimahogany/hermes-agent-hint) | Inference-side awareness: `X-Agent-Hint` header (session id, state, priority, cache pin) so an engine can pin a session to its KV-cache instance · stdlib-only · beta |
 | [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) | Define/Plan/Build/Verify loop for non-engineers; `beta`, v0.3.5, 97 behavioural tests |
 | [spec-driven-data-analysis](https://github.com/bmtrnavsky/spec-driven-data-analysis) | Spec locked before data access plus a memoryless reviewer; `beta`, v0.9.6 |
+| [storm-fusion-research-pipeline](https://github.com/bmtrnavsky/storm-fusion-research-pipeline) | Multi-model research panel with quote-level citation verification; `beta`, 261 tests |
 
 **Browse more:** [awesome-hermes-agent-skills](https://github.com/frankxai/awesome-hermes-agent-skills) · [0xNyk](https://github.com/0xNyk/awesome-hermes-agent) · [SamurAIGPT](https://github.com/SamurAIGPT/awesome-hermes-agent)
 
