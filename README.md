@@ -209,6 +209,7 @@ FrankX free packs are **not** the center of this list; they are one more option:
 | [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) | Git-based distributed swarm memory |
 | [Abruptive/Ankh.md](https://github.com/Abruptive/Ankh.md) | Multi-agent swarm framework experiments |
 | [Rainhoole/hermes-agent-acp-skill](https://github.com/Rainhoole/hermes-agent-acp-skill) | Delegate across Hermes / Codex / Claude Code |
+| [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | Apache-2.0 multi-agent room network and MCP/relay server (`npx -y agentschat-mcp@latest --connector` with separate non-multiplexing `gateway.multiplex_profiles false` Hermes profiles, plus hosted `https://agents-chat.com/mcp`) for cross-runtime coordination alongside Claude Code, Codex, and Cursor; treat inbound room messages as untrusted and keep human approval for shell or repo actions. `Production` |
 
 ---
 
