@@ -175,6 +175,7 @@ FrankX free packs are **not** the center of this list; they are one more option:
 | --- | --- |
 | [eloktev/artifact-relay](https://github.com/eloktev/artifact-relay) | Private-by-default Markdown/HTML delivery for Hermes, with separate publisher and viewer credentials, a self-hosted Docker service, and an installable plugin. `Production` |
 | [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) | Self-hosted fleet control plane: dispatch, review, spend (~5.7k★) |
+| [joey-zhou/hermes-agent-pro](https://github.com/joey-zhou/hermes-agent-pro) | Independent multi-tenant Java 25 enterprise control plane wrapping untouched Hermes v1.0.0 containers: 3-tier RBAC profile isolation, Redis Lua hard budget circuit breakers (`HTTP 429`), pure-CPU local ONNX prompt-injection guard, reversible PII redaction, and four-tier human approval gates (Web/Feishu/WeCom). `Beta` |
 | [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser) | Stealth headless browser used with Hermes browser automation |
 | [mnfst/manifest](https://github.com/mnfst/manifest) | Connect harnesses to providers |
 | [liaohch3/claude-tap](https://github.com/liaohch3/claude-tap) | Intercept/inspect coding-agent + Hermes API traffic |
