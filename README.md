@@ -224,6 +224,7 @@ FrankX free packs are **not** the center of this list; they are one more option:
 | [ReadyHermes](https://readyhermes.com/) | Hosted Hermes Agent: a dedicated agent per account, no server, Docker or API keys; Telegram, WhatsApp, Discord, WeChat or browser chat; 1-hour free trial, then from $3.99/mo |
 | [mac4claw](https://mac4claw.com/agents/hermes-agent) | Dedicated Mac Mini M4 in a US data center, on 24/7, for running Hermes on macOS (iMessage via BlueBubbles, Xcode, Apple-only tools); SSH, VNC, Tailscale, static US residential IP; you install Hermes; paid, $599 per 3 months |
 | [HostYourBot](https://hostyourbot.com/agents/hermes-agent/) | Managed Hermes Agent: installed on a private Linux server of your own before you sign in, without its browser tools; chat from Telegram, Discord, a Slack workspace or WhatsApp; bring your own model key; paid, from $8.99/mo (Starter, as of 4 Dec 2026), 7-day refund on a first order |
+| [OneClickClaw](https://oneclickclaw.io/hermes) | Managed Hermes Agent on a dedicated VPS per customer in Denmark (EU), installed and kept running for you; Telegram, WhatsApp, Discord, Slack and more; bring your own model key or sign in with a ChatGPT, SuperGrok, Nous Portal or MiniMax subscription; paid, from €14.99/mo (Starter, as of 18 Dec 2026), 7-day free trial with a Google account and no card |
 
 In-repo deploy templates: [`templates/deploy/`](templates/deploy/) · [docs/deployment-matrix.md](docs/deployment-matrix.md)
 
