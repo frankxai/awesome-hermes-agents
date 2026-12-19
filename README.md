@@ -121,6 +121,7 @@ Key docs: [Profiles](https://hermes-agent.nousresearch.com/docs/user-guide/profi
 | [ZeroPointRepo/youtube-skills](https://github.com/ZeroPointRepo/youtube-skills) | YouTube search + robust transcripts |
 | [dachaimahogany/hermes-agent-hint](https://github.com/dachaimahogany/hermes-agent-hint) | Inference-side awareness: `X-Agent-Hint` header (session id, state, priority, cache pin) so an engine can pin a session to its KV-cache instance · stdlib-only · beta |
 | [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) | Define/Plan/Build/Verify loop for non-engineers; `beta`, v0.3.5, 97 behavioural tests |
+| [tubeagentkit/youtube-transcript-hermes-plugin](https://github.com/tubeagentkit/youtube-transcript-hermes-plugin) | YouTube transcripts, search, channels and playlists through a hosted remote MCP server, plus four skills · MIT · needs a GetYouTubeTranscript API key |
 
 **Browse more:** [awesome-hermes-agent-skills](https://github.com/frankxai/awesome-hermes-agent-skills) · [0xNyk](https://github.com/0xNyk/awesome-hermes-agent) · [SamurAIGPT](https://github.com/SamurAIGPT/awesome-hermes-agent)
 
