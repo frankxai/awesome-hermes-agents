@@ -170,6 +170,7 @@ FrankX free packs are **not** the center of this list; they are one more option:
 | [greyhaven-ai/autocontext](https://github.com/greyhaven-ai/autocontext) | Self-curating context harness |
 | [penfieldlabs/hermes-penfield](https://github.com/penfieldlabs/hermes-penfield) | Memory provider for Penfield knowledge graph |
 | [louis030195/hyperconsciousness](https://github.com/louis030195/hyperconsciousness) | Experimental Rust knowledge store with encrypted, append-only records; Hermes instruction skill and MCP retrieval through scoped, expiring grants |
+| [DomiAi2026/memory-cloud](https://github.com/DomiAi2026/memory-cloud) | Cloud memory layer shared across Hermes and other AI Agents such as Claude Code, Codex and Cursor; official Hermes plugin with read-only MemoryProvider prefetch, plus MCP and Skill |
 
 ---
 
