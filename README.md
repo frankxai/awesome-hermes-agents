@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Awesome Hermes Agents" width="100%">
+  <img src="assets/readme/hero.webp" width="100%" alt="Five small white robots of different builds standing in a row">
 </p>
 
 <h1 align="center">Awesome Hermes Agents</h1>
