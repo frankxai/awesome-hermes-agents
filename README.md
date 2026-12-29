@@ -331,6 +331,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\hermes-swarm.ps1 d
 
 [MIT](LICENSE)
 
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
+
 ---
 
 <p align="center">
