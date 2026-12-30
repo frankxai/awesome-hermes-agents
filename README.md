@@ -237,6 +237,7 @@ FrankX free packs are **not** the center of this list; they are one more option:
 | [OneClickClaw](https://oneclickclaw.io/hermes) | Managed Hermes Agent on a dedicated VPS per customer in Denmark (EU), installed and kept running for you; Telegram, WhatsApp, Discord, Slack and more; bring your own model key or sign in with a ChatGPT, SuperGrok, Nous Portal or MiniMax subscription; paid, from €14.99/mo (Starter, as of 18 Dec 2026), 7-day free trial with a Google account and no card |
 | [PC Place](https://pc.place/guides/hermes-agent-24-7) | Always-on Ubuntu VM with a desktop you open in the browser; you install Hermes yourself with the official installer, following a tested step-by-step guide (`--install-gateway-service`, Telegram connected by QR code, gateway keeps running after logout); bring your own model key; paid, from $8/mo for 4 GB RAM (as of 19 Dec 2026), billed by the minute, pause keeps memory and pays only for disk |
 | [AI Agent Hosting Finder](https://github.com/aiagentstore/ai-agent-hosting-finder) | Filter hosts by Hermes Agent support and concurrent OpenClaw use. Links to provider docs. Maintained by AI Agent Store, a listed provider. |
+| [highclaws-com/highclaws-core](https://github.com/highclaws-com/highclaws-core) | Open-source cloud sandboxes for Hermes agents on Proxmox (bare metal or a spare PC): web console, shared browser, automatic backups, thin CLI + private tunnel, billing included |
 
 In-repo deploy templates: [`templates/deploy/`](templates/deploy/) · [docs/deployment-matrix.md](docs/deployment-matrix.md)
 
