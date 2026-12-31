@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Awesome Hermes Agents" width="100%">
+  <img src="assets/readme/hero.webp" width="100%" alt="Five small white robots of different builds standing in a row">
 </p>
 
 <h1 align="center">Awesome Hermes Agents</h1>
@@ -121,6 +121,7 @@ Key docs: [Profiles](https://hermes-agent.nousresearch.com/docs/user-guide/profi
 | [ZeroPointRepo/youtube-skills](https://github.com/ZeroPointRepo/youtube-skills) | YouTube search + robust transcripts |
 | [dachaimahogany/hermes-agent-hint](https://github.com/dachaimahogany/hermes-agent-hint) | Inference-side awareness: `X-Agent-Hint` header (session id, state, priority, cache pin) so an engine can pin a session to its KV-cache instance · stdlib-only · beta |
 | [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) | Define/Plan/Build/Verify loop for non-engineers; `beta`, v0.3.5, 97 behavioural tests |
+| [tubeagentkit/youtube-transcript-hermes-plugin](https://github.com/tubeagentkit/youtube-transcript-hermes-plugin) | YouTube transcripts, search, channels and playlists through a hosted remote MCP server, plus four skills · MIT · needs a GetYouTubeTranscript API key |
 | [spec-driven-data-analysis](https://github.com/bmtrnavsky/spec-driven-data-analysis) | Spec locked before data access plus a memoryless reviewer; `beta`, v0.9.6 |
 | [storm-fusion-research-pipeline](https://github.com/bmtrnavsky/storm-fusion-research-pipeline) | Multi-model research panel with quote-level citation verification; `beta`, 261 tests |
 
@@ -170,6 +171,7 @@ FrankX free packs are **not** the center of this list; they are one more option:
 | [greyhaven-ai/autocontext](https://github.com/greyhaven-ai/autocontext) | Self-curating context harness |
 | [penfieldlabs/hermes-penfield](https://github.com/penfieldlabs/hermes-penfield) | Memory provider for Penfield knowledge graph |
 | [louis030195/hyperconsciousness](https://github.com/louis030195/hyperconsciousness) | Experimental Rust knowledge store with encrypted, append-only records; Hermes instruction skill and MCP retrieval through scoped, expiring grants |
+| [DomiAi2026/memory-cloud](https://github.com/DomiAi2026/memory-cloud) | Cloud memory layer shared across Hermes and other AI Agents such as Claude Code, Codex and Cursor; official Hermes plugin with read-only MemoryProvider prefetch, plus MCP and Skill |
 
 ---
 
@@ -198,6 +200,8 @@ FrankX free packs are **not** the center of this list; they are one more option:
 | [voygr-tech/placecall](https://github.com/voygr-tech/placecall) | Remote MCP (`https://api.voygr.tech/mcp/`) that lets Hermes place real phone calls to US businesses (bookings, appointments, quotes, opening hours) and get back the outcome and transcript. Connect with `hermes mcp add placecall --url https://api.voygr.tech/mcp/ --auth header`. Each call rings a real phone and is billed per outcome, so keep `place_call` behind operator approval. `Hosted service` |
 | [Imagera MCP](https://imagera.ai/mcp) | Remote MCP (`https://mcp.imagera.ai/mcp`, OAuth) that lets Hermes and other agents generate images, video, voiceovers and music, with saved Character IDs that keep a face or product consistent across shots. Every call is quoted in credits before it runs (paid Imagera account). Skills: [alexadams6ix/imagera-skills](https://github.com/alexadams6ix/imagera-skills) |
 | [Kling AI MCP](https://kling.ai/app/mcp/guide) | Official remote MCP (`https://kling.ai/mcp/plugin`, OAuth 2.1 DCR) that lets Hermes and other agents generate videos, images, multi-shot storyboards, and motion-controlled clips with reusable Element IDs. Discovery/status tools are free; 7 generation tools spend account credits. Skills: [klingai-tech/claude-plugin](https://github.com/klingai-tech/claude-plugin). `Production` |
+| [Magic Hour MCP](https://magichour.ai/mcp) | Official remote MCP (`https://mcp.magichour.ai/`, OAuth or API key) that lets Hermes and other agents create and edit video, images, and audio: image to video, face swap, lip sync, video translation, and voices. Balance, estimate, and status tools are free; generation spends account credits, so keep those tools behind operator approval. Skills: [magichourhq/skills](https://github.com/magichourhq/skills). `Production` |
+| [MartLLM MCP](https://martllm.com/docs/hermes) | Official remote MCP (`https://api.martllm.com/mcp/connect`, OAuth) that lets Hermes make and edit pictures, start videos and music, and make voice-overs from many models (Seedance, Kling, Veo, Nano Banana and more) with one prepaid MartLLM account. A second server, `https://api.martllm.com/mcp/public`, needs no account and lists models and quotes a request's price before it runs. Install: `hermes plugins install AL-Global-Org/martllm-hermes --enable && hermes mcp login martllm`; the same plugin is in Hermes' plugin catalog (`martllm`). Generation spends prepaid balance, so keep those tools behind operator approval. Source: [AL-Global-Org/martllm-hermes](https://github.com/AL-Global-Org/martllm-hermes) (MIT). `Production` |
 | [Health Vietnam MCP](https://healthvietnam.com/mcp) | Read-only zero-auth Streamable HTTP remote MCP (`https://healthvietnam.com/mcp`, 12 tools) giving Hermes agents evidence-based medical guides, ICD-10/WHO ATC hubs, validated clinical calculators, and 12,200+ Vietnam clinic listings across 15 languages; companion `SKILL.md` bundle in [awesome-hermes-agent-skills](https://github.com/frankxai/awesome-hermes-agent-skills) and [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com). `Beta` |
 | [worklittle/jobs-mcp](https://github.com/worklittle/jobs-mcp) | Free remote MCP (`https://mcp.worklittle.com/`) that lets Hermes search 7.5M+ open jobs from company career pages by role, place, pay and visa sponsorship, with links straight to the employer posting. Search needs no account. Add `mcp_servers: worklittle: url: "https://mcp.worklittle.com/"` to `~/.hermes/config.yaml`, then `hermes mcp test worklittle`. `apply_for_job` submits a real application from the person's connected Worklittle account (`auth: oauth`), so keep it behind operator approval. `Production` |
 | [Poptin - Email Marketing & Pop Ups](https://github.com/Poptin-LTD/Poptin-MCP/tree/fcf9aa06f72c7c4b3288387803e53c6f32580925/plugins/hermes) | Beta Hermes package for popup and signup form analysis, audience segmentation, and email campaign drafts through Poptin’s hosted MCP. An eligible account and native OAuth setup are required; keep `trust: untrusted` for write and send approvals. |
@@ -233,6 +237,8 @@ FrankX free packs are **not** the center of this list; they are one more option:
 | [HostYourBot](https://hostyourbot.com/agents/hermes-agent/) | Managed Hermes Agent: installed on a private Linux server of your own before you sign in, without its browser tools; chat from Telegram, Discord, a Slack workspace or WhatsApp; bring your own model key; paid, from $8.99/mo (Starter, as of 4 Dec 2026), 7-day refund on a first order |
 | [OneClickClaw](https://oneclickclaw.io/hermes) | Managed Hermes Agent on a dedicated VPS per customer in Denmark (EU), installed and kept running for you; Telegram, WhatsApp, Discord, Slack and more; bring your own model key or sign in with a ChatGPT, SuperGrok, Nous Portal or MiniMax subscription; paid, from €14.99/mo (Starter, as of 18 Dec 2026), 7-day free trial with a Google account and no card |
 | [PC Place](https://pc.place/guides/hermes-agent-24-7) | Always-on Ubuntu VM with a desktop you open in the browser; you install Hermes yourself with the official installer, following a tested step-by-step guide (`--install-gateway-service`, Telegram connected by QR code, gateway keeps running after logout); bring your own model key; paid, from $8/mo for 4 GB RAM (as of 19 Dec 2026), billed by the minute, pause keeps memory and pays only for disk |
+| [AI Agent Hosting Finder](https://github.com/aiagentstore/ai-agent-hosting-finder) | Filter hosts by Hermes Agent support and concurrent OpenClaw use. Links to provider docs. Maintained by AI Agent Store, a listed provider. |
+| [Lobsterland](https://lobsterland.ing/hermes/) | Managed Hermes Agent on an isolated instance with no public IP; browser chat, Telegram and Slack; bring your own model key, sign in with a ChatGPT plan, or add included AI; OpenClaw is available on the same account; paid, from $6.90/mo (Light, as of 27 Dec 2026), 7-day free trial on Light, card required |
 | [PlayNHost](https://playnhost.com/hermes-agent-hosting/) | Managed Hermes Agent set up in a web panel, with no VPS, Docker or SSH: paste a model key and a bot token, then press Start; chat from Telegram, Discord or Fluxer; no web dashboard or WhatsApp; bring your own model key; paid, from $5.49/mo for 2 GB RAM (PLUS, as of 26 Dec 2026), 72-hour money-back on a first order |
 
 In-repo deploy templates: [`templates/deploy/`](templates/deploy/) · [docs/deployment-matrix.md](docs/deployment-matrix.md)
@@ -328,6 +334,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\hermes-swarm.ps1 d
 ## License
 
 [MIT](LICENSE)
+
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
 
 ---
 
