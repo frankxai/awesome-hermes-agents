@@ -124,6 +124,7 @@ Key docs: [Profiles](https://hermes-agent.nousresearch.com/docs/user-guide/profi
 | [tubeagentkit/youtube-transcript-hermes-plugin](https://github.com/tubeagentkit/youtube-transcript-hermes-plugin) | YouTube transcripts, search, channels and playlists through a hosted remote MCP server, plus four skills · MIT · needs a GetYouTubeTranscript API key |
 | [spec-driven-data-analysis](https://github.com/bmtrnavsky/spec-driven-data-analysis) | Spec locked before data access plus a memoryless reviewer; `beta`, v0.9.6 |
 | [storm-fusion-research-pipeline](https://github.com/bmtrnavsky/storm-fusion-research-pipeline) | Multi-model research panel with quote-level citation verification; `beta`, 261 tests |
+| [firecrawl/firecrawl-hermes-plugin](https://github.com/firecrawl/firecrawl-hermes-plugin) | Search, Scrape, Parse, Crawl, Map, Interact and Monitor from Hermes through Firecrawl's hosted MCP server, plus local business, property, retail and company data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/places?utm_source=awesome-hermes-agents&utm_medium=integration) · in the Hermes plugin catalog · Firecrawl OAuth sign-in or API key · calls use Firecrawl credits and need Hermes approval (once, per session or always) |
 
 **Browse more:** [awesome-hermes-agent-skills](https://github.com/frankxai/awesome-hermes-agent-skills) · [0xNyk](https://github.com/0xNyk/awesome-hermes-agent) · [SamurAIGPT](https://github.com/SamurAIGPT/awesome-hermes-agent)
 
