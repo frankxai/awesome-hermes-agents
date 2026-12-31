@@ -156,6 +156,7 @@ FrankX free packs are **not** the center of this list; they are one more option:
 | [nodelike/sikemux](https://github.com/nodelike/sikemux) | Native Mac/Linux app running Hermes over ACP as one team with Claude Code and Codex, phone apps · MIT |
 | [tech-team-up/techteamup](https://github.com/tech-team-up/techteamup) | Self-hosted task workspace where every job is a task with its own Hermes session, a plain-words timeline and a status, plus approvals and phone alerts · MIT · beta |
 | [deepseek-whale](https://github.com/bmtrnavsky/deepseek-whale) | Desktop titlebar DeepSeek peak/off-peak pricing indicator with countdown; `experimental` |
+| [Arismemo/Dermes](https://github.com/Arismemo/Dermes) | Independent open-source macOS desktop client for a local or SSH Hermes gateway: steer a running task and approve its commands in the conversation · MIT · `experimental` |
 
 ---
 
